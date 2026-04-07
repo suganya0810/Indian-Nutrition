@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aarogya Thali – Indian Meal Plans</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-wrap">
+      <div class="logo">
+        <span class="logo-leaf">🍃</span>
+        <div class="logo-text">
+          <span class="logo-main">Aarogya Thali</span>
+          <span class="logo-sub">Indian Nutrition</span>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#select">Conditions</a>
+        <a href="#tips">Tips</a>
+      </nav>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-badge">🌿 Ayurveda + Modern Nutrition</p>
+      <h1>Food is Your<br/><em>Best Medicine</em></h1>
+      <p class="hero-sub">Select your health condition and instantly get a complete Indian meal plan — with exact quantities, timings, and step-by-step recipes.</p>
+      <a href="#select" class="cta-btn">
+        <span>Choose Your Condition</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+    <div class="hero-floats">
+      <span class="f1">🥣</span><span class="f2">🌾</span><span class="f3">🫚</span>
+      <span class="f4">🧄</span><span class="f5">🌿</span><span class="f6">🍋</span>
+    </div>
+  </section>
+
+  <!-- ===== CONDITION SELECTOR ===== -->
+  <section class="select-section" id="select">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Select Your Health Condition</h2>
+        <p>Tap a card to see your personalized 7-day Indian meal plan with full recipes</p>
+      </div>
+      <div class="cond-grid" id="condGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEAL PLAN VIEW ===== -->
+  <section class="plan-section" id="planSection" style="display:none;">
+    <div class="container">
+      <button class="back-btn" id="backBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Conditions
+      </button>
+
+      <!-- Condition Banner -->
+      <div class="plan-banner" id="planBanner"></div>
+
+      <!-- DO / AVOID chips -->
+      <div class="food-rules" id="foodRules"></div>
+
+      <!-- Day Selector -->
+      <div class="day-nav">
+        <h3 class="day-nav-title">📅 Choose a Day</h3>
+        <div class="day-tabs" id="dayTabs"></div>
+      </div>
+
+      <!-- Daily Meal Plan -->
+      <div class="daily-plan" id="dailyPlan"></div>
+
+    </div>
+  </section>
+
+  <!-- ===== TIPS ===== -->
+  <section class="tips-section" id="tips">
+    <div class="container">
+      <div class="sec-head light">
+        <h2>Golden Eating Rules</h2>
+        <p>Follow these daily for maximum benefit from your meal plan</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-item">
+          <div class="tip-emoji">🌅</div>
+          <h4>Wake-up Ritual</h4>
+          <p>Drink 1–2 glasses of warm water immediately after waking. Add lemon or methi seeds based on your condition.</p>
+        </div>
+        <div class="tip-item">
+          <div class="tip-emoji">⏰</div>
+          <h4>Meal Timing</h4>
+          <p>Breakfast by 8:30 AM · Lunch 12–1:30 PM · Evening 4–5 PM · Dinner by 7:30 PM. Never skip meals.</p>
+        </div>
+        <div class="tip-item">
+          <div class="tip-emoji">🍽️</div>
+          <h4>Portion Control</h4>
+          <p>Eat until 80% full. One fist = one serving of grains. Palm = protein. Use katori sizes mentioned in each recipe.</p>
+        </div>
+        <div class="tip-item">
+          <div class="tip-emoji">💧</div>
+          <h4>Water Intake</h4>
+          <p>8–10 glasses daily. Drink 30 min before meals, not during. Warm water aids digestion better than cold.</p>
+        </div>
+        <div class="tip-item">
+          <div class="tip-emoji">🌿</div>
+          <h4>Spice as Medicine</h4>
+          <p>Turmeric, ginger, cumin, coriander — use them in every meal. These are your daily free medicine cabinet.</p>
+        </div>
+        <div class="tip-item">
+          <div class="tip-emoji">🚶</div>
+          <h4>Walk After Meals</h4>
+          <p>A gentle 10–15 minute walk after lunch and dinner improves digestion and regulates blood sugar significantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span>🍃</span> Aarogya Thali
+      </div>
+      <p class="footer-disc">Educational nutritional information only. Always consult a qualified doctor or registered dietitian before making dietary changes, especially if you have a medical condition or are on medication.</p>
+      <p class="footer-copy">© 2025 Aarogya Thali. Made with ❤️ for better Indian health.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
